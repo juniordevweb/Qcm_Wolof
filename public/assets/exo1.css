@@ -1,0 +1,31 @@
+.question-box {
+  background-color: #d8eef1;
+}
+
+@media (max-width: 768px) {
+
+  aside {
+    display: none;
+  }
+
+  main {
+    width: 100%;
+  }
+
+  .question-box {
+    padding: 20px;
+  }
+}
+.question {
+  display: none;
+}
+
+.question-active {
+  display: block;
+}
+.qcm3 {
+  width : 70px;
+}
+h6{
+  color:blue;
+}
